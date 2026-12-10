@@ -9,7 +9,7 @@ DAN mesin hidup. Saat motor parkir (mesin mati) alarm diam, dan saat standar
 sudah naik alarm juga diam. Tidak ada bunyi palsu.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/ss7xih-fJS0
 
 ## Komponen
 
